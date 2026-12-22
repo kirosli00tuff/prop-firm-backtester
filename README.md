@@ -1,5 +1,7 @@
 # PropFirmBacktester (pfb)
 
+> **This repository has moved.** The backtester is now part of [PropExperiment](https://github.com/kirosli00tuff/PropExperiment), in the [`backtester`](https://github.com/kirosli00tuff/PropExperiment/tree/main/backtester) folder, next to the research that uses it. This copy is archived: it stays readable and gets no more updates.
+
 A laptop-scale backtester for intraday CME futures strategies that also prices the prop-firm side of a
 strategy: the probability of passing an evaluation, days to pass, the cost of getting funded and the expected
 value per account purchase, per firm and plan. It is built to be driven both by a person (a Streamlit
